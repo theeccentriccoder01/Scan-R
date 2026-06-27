@@ -1,0 +1,12 @@
+{
+  "appId": "com.edulinkup.scanr",
+  "appName": "Scan-R",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
+

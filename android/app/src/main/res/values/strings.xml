@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Scan-R</string>
+    <string name="title_activity_main">Scan-R</string>
+    <string name="package_name">com.edulinkup.scanr</string>
+    <string name="custom_url_scheme">com.edulinkup.scanr</string>
+</resources>

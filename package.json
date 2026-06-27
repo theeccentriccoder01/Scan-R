@@ -1,0 +1,20 @@
+{
+  "name": "project-3---scan-r",
+  "version": "1.0.0",
+  "description": "<div align=\"center\"><img src=\"Scan-RLogo.png\" style=\"width: 220px; height: 220px;\" /></div>",
+  "main": "qr-scanner-worker.min.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sync:android": "npx cap sync android",
+    "open:android": "npx cap open android",
+    "sync:web": "powershell -NoProfile -Command \"Copy-Item -Path index.html, script.js, style.css, qr-scanner.min.js, qr-scanner-worker.min.js, S.png, Scan-RLogo.png, Light.png, Dark.png -Destination www -Force; Copy-Item -Path favicon -Destination www -Recurse -Force\"",
+    "build": "npm run sync:web && npm run sync:android"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/core": "^8.2.0"
+  }
+}
